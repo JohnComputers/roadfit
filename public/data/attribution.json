@@ -1,22 +1,22 @@
 {
-  "generatedAt": "2026-11-10T01:01:38Z",
+  "generatedAt": "2026-11-15T13:56:20Z",
   "sources": [
     {
       "name": "EPA/DOE FuelEconomy.gov",
       "url": "https://www.fueleconomy.gov/feg/download.shtml",
-      "retrievedAt": "2026-11-08T19:39:49Z",
+      "retrievedAt": "2026-11-15T13:56:03Z",
       "license": "U.S. federal government public data"
     },
     {
       "name": "NHTSA vPIC",
       "url": "https://vpic.nhtsa.dot.gov/api/",
-      "retrievedAt": "2026-11-08T19:39:51Z",
+      "retrievedAt": "2026-11-15T13:56:08Z",
       "license": "U.S. federal government open data"
     },
     {
       "name": "ForCar",
       "url": "https://forcar.org/open-data/",
-      "retrievedAt": "2026-11-08T19:39:50Z",
+      "retrievedAt": "2026-11-15T13:56:04Z",
       "license": "CC BY 4.0",
       "priceMethodology": "Aggregated asking prices by make/model/model year; not completed sales or verified live inventory."
     },
