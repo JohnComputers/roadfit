@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "catalogVersion": "dd4900284b635131",
-  "generatedAt": "2026-11-29T15:33:26Z",
+  "catalogVersion": "e988e8828549d4d3",
+  "generatedAt": "2026-12-06T15:39:25Z",
   "total": 49799,
-  "pricedCount": 15474,
-  "unpricedCount": 34325,
+  "pricedCount": 15562,
+  "unpricedCount": 34237,
   "shards": [
     {
       "id": "year-1984-1989_price-unavailable",
@@ -15,29 +15,29 @@
       "minPrice": null,
       "maxPrice": null,
       "bytes": 8402069,
-      "sha256": "493decf876e0aa7a3d1d0825a37728ab23be26ab490b74ead2af1959d0084fba"
+      "sha256": "1ae9f9a5a8a1017c71a08cad9cd99297cdfd2540575fca4ca8982d5bdf2b9600"
     },
     {
       "id": "year-1990-1999_price-000000-009999",
       "url": "data/catalog/year-1990-1999_price-000000-009999.json",
-      "count": 1494,
+      "count": 1522,
       "minYear": 1990,
       "maxYear": 1999,
       "minPrice": 1819,
-      "maxPrice": 9872,
-      "bytes": 2576256,
-      "sha256": "2907653c739480618b3d5dc43c9f13dd106903c9b5703ce190126c66878df1ed"
+      "maxPrice": 9899,
+      "bytes": 2627072,
+      "sha256": "4ccb30f97ae2f8bac250a2c282ff2f827e4e790fc3fbed65584f3c34a18a61e3"
     },
     {
       "id": "year-1990-1999_price-010000-024999",
       "url": "data/catalog/year-1990-1999_price-010000-024999.json",
-      "count": 237,
+      "count": 224,
       "minYear": 1990,
       "maxYear": 1999,
       "minPrice": 10013,
       "maxPrice": 22391,
-      "bytes": 422200,
-      "sha256": "66340fcbf7a2080b38804860d6dc936decc2c35b68c7a6031df9ad9b04df67b5"
+      "bytes": 397185,
+      "sha256": "cfa482efcc4fc63b3aad5a1d259d7710b41bf7f91103abcf3ac2d89fd862da39"
     },
     {
       "id": "year-1990-1999_price-025000-049999",
@@ -48,7 +48,7 @@
       "minPrice": 26314,
       "maxPrice": 29366,
       "bytes": 8407,
-      "sha256": "b1306012ebaa8fa07efeef7331b13c692aa2c61ef4ef25d0801ca7a7a812ff58"
+      "sha256": "9563ee7bf0366b54301ca5c26c056d5aa33407769c080ec9cdb5cb964f72ce63"
     },
     {
       "id": "year-1990-1999_price-050000-099999",
@@ -59,40 +59,40 @@
       "minPrice": 62000,
       "maxPrice": 62000,
       "bytes": 3546,
-      "sha256": "e431ed2fb8f454924f616cf9e09bbccb32923f02a6ec882ce4abd5b9bb0d6c10"
+      "sha256": "a9ccc43eff0d4e72a739fbba5f1aca28a1a9a9500d463393c9a258e6854f1e18"
     },
     {
       "id": "year-1990-1999_price-unavailable",
       "url": "data/catalog/year-1990-1999_price-unavailable.json",
-      "count": 7698,
+      "count": 7683,
       "minYear": 1990,
       "maxYear": 1999,
       "minPrice": null,
       "maxPrice": null,
-      "bytes": 8744722,
-      "sha256": "4ca07fcf5c302d7dbb58fe89ccc45a434ba0c17b3d2c512f38f4275d642967b1"
+      "bytes": 8726447,
+      "sha256": "cd8e9e8440d8500691911893d8796661feaa260c3d1d6c1074215298ffa18323"
     },
     {
       "id": "year-2000-2009_price-000000-009999",
       "url": "data/catalog/year-2000-2009_price-000000-009999.json",
-      "count": 4515,
+      "count": 4542,
       "minYear": 2000,
       "maxYear": 2009,
       "minPrice": 1643,
-      "maxPrice": 9893,
-      "bytes": 7637483,
-      "sha256": "0160dde2498fd512cc9d39f3d1877fdac918d0c432503c7921d2558fef7d4617"
+      "maxPrice": 9926,
+      "bytes": 7681684,
+      "sha256": "c048878c9f9b6c3dcddc08050778eea2161d16441fffae52fcc0255a6c69653c"
     },
     {
       "id": "year-2000-2009_price-010000-024999",
       "url": "data/catalog/year-2000-2009_price-010000-024999.json",
-      "count": 352,
+      "count": 356,
       "minYear": 2000,
       "maxYear": 2009,
-      "minPrice": 10030,
-      "maxPrice": 24930,
-      "bytes": 601046,
-      "sha256": "b6356b925eb9461e14b1c0d8cad8c874ee6d1d385dbc65ae7f5fb7baeb5dd572"
+      "minPrice": 10062,
+      "maxPrice": 24981,
+      "bytes": 607581,
+      "sha256": "42a3d0655079d0135756204c403f2c0c5abae8ccce4b49e5f8a85caa129c1db2"
     },
     {
       "id": "year-2000-2009_price-025000-049999",
@@ -100,10 +100,10 @@
       "count": 59,
       "minYear": 2000,
       "maxYear": 2009,
-      "minPrice": 25241,
-      "maxPrice": 49589,
-      "bytes": 106659,
-      "sha256": "7d0421a7f4efad4ea04659c2b1b2823d0aba69dc96c68a8ac908fb20a95775d6"
+      "minPrice": 25480,
+      "maxPrice": 49489,
+      "bytes": 106624,
+      "sha256": "d1a71f284725f0915ba2b17bc5106ec4e1e59f1da1c3d19c4a83716740db1275"
     },
     {
       "id": "year-2000-2009_price-050000-099999",
@@ -112,42 +112,42 @@
       "minYear": 2000,
       "maxYear": 2009,
       "minPrice": 62691,
-      "maxPrice": 88896,
+      "maxPrice": 88747,
       "bytes": 8053,
-      "sha256": "c58a50ca6eb77625f8768d316db6b21c9b6e2de4089d055e4bca163002172151"
+      "sha256": "68dfac1c039ce025a40904dbdad48af8711d874a3116e1a4f04459a59b41a647"
     },
     {
       "id": "year-2000-2009_price-unavailable",
       "url": "data/catalog/year-2000-2009_price-unavailable.json",
-      "count": 5666,
+      "count": 5635,
       "minYear": 2000,
       "maxYear": 2009,
       "minPrice": null,
       "maxPrice": null,
-      "bytes": 5844435,
-      "sha256": "f459eaba5bc7c30e717de0e39aadcd8bb3e03a0c5618965c16e8956adebbc218"
+      "bytes": 5809530,
+      "sha256": "0fef0ff1a022837bc444559fadb113ee3afec169546de61fb63216945e07701c"
     },
     {
       "id": "year-2010-2019_price-000000-009999",
       "url": "data/catalog/year-2010-2019_price-000000-009999.json",
-      "count": 3338,
+      "count": 3360,
       "minYear": 2010,
       "maxYear": 2019,
-      "minPrice": 2696,
-      "maxPrice": 9963,
-      "bytes": 5643045,
-      "sha256": "614e286da78223de0ec2ead0e8c06dcac29ad66b5b1d948f655e3ba3e46db211"
+      "minPrice": 2633,
+      "maxPrice": 9986,
+      "bytes": 5679941,
+      "sha256": "5f45ca41435c8336109e1ecee3f4085d3e947cb94097c89ff13d780412b3dc0b"
     },
     {
       "id": "year-2010-2019_price-010000-024999",
       "url": "data/catalog/year-2010-2019_price-010000-024999.json",
-      "count": 2294,
+      "count": 2285,
       "minYear": 2010,
       "maxYear": 2019,
-      "minPrice": 10001,
-      "maxPrice": 24914,
-      "bytes": 3843567,
-      "sha256": "831a073bf2a718d0505d003a75cbfa156fb0e19a42698e5f598fdc7f81a354ce"
+      "minPrice": 10000,
+      "maxPrice": 24844,
+      "bytes": 3827528,
+      "sha256": "c5b5c33e254120740ef6dec1c8b626183063d8a966830e323dbb0986bc615edf"
     },
     {
       "id": "year-2010-2019_price-025000-049999",
@@ -156,20 +156,20 @@
       "minYear": 2010,
       "maxYear": 2019,
       "minPrice": 25216,
-      "maxPrice": 49871,
-      "bytes": 428118,
-      "sha256": "8b0eefbdc07b7c46c595091a1ab087e45535ad2b27888de72ccbf21a84258126"
+      "maxPrice": 49734,
+      "bytes": 429154,
+      "sha256": "e495223e4035c2f34d7039462106bba20a68f391408d7e34d56ef313516dd2d0"
     },
     {
       "id": "year-2010-2019_price-050000-099999",
       "url": "data/catalog/year-2010-2019_price-050000-099999.json",
-      "count": 36,
+      "count": 34,
       "minYear": 2011,
       "maxYear": 2019,
-      "minPrice": 50084,
+      "minPrice": 51630,
       "maxPrice": 97978,
-      "bytes": 65648,
-      "sha256": "1065543e0b49f0e4898123bc54ad09b8f49a5800496348b56078ba68e957199e"
+      "bytes": 62345,
+      "sha256": "e65920ce138368e4eca39f308b6b7f0dc702ff3340b170bf08615eaa5a88b53b"
     },
     {
       "id": "year-2010-2019_price-100000-249999",
@@ -180,62 +180,62 @@
       "minPrice": 107492,
       "maxPrice": 170566,
       "bytes": 6689,
-      "sha256": "4f00c7b58c5dda7354395c987eb3a1577f813d782cb0cc44a3452c4e08deb30a"
+      "sha256": "3a6a721705279f66db8f2e01614e4d7766fe7aaca736310b4933eba88e55af18"
     },
     {
       "id": "year-2010-2019_price-unavailable",
       "url": "data/catalog/year-2010-2019_price-unavailable.json",
-      "count": 6375,
+      "count": 6364,
       "minYear": 2010,
       "maxYear": 2019,
       "minPrice": null,
       "maxPrice": null,
-      "bytes": 6542852,
-      "sha256": "268297fe15c18315db804b018921574b498ccd490ce22daa920a053f65be0c84"
+      "bytes": 6529888,
+      "sha256": "5fc247865e0142949b6ce5f8b28752fb29c184fe7eb69d2634736db2d2965f1b"
     },
     {
       "id": "year-2020-2029_price-000000-009999",
       "url": "data/catalog/year-2020-2029_price-000000-009999.json",
-      "count": 25,
+      "count": 31,
       "minYear": 2020,
-      "maxYear": 2022,
-      "minPrice": 6065,
-      "maxPrice": 9885,
-      "bytes": 49865,
-      "sha256": "183bbe820504f8ac879d41a73c907abe317be6ad6959ba6c5bdf7f7e203cb412"
+      "maxYear": 2027,
+      "minPrice": 1587,
+      "maxPrice": 9980,
+      "bytes": 59489,
+      "sha256": "f38c94853b4b97489ae1f334a2a6dfbf906d63471886b38d04cf4ee06afcf583"
     },
     {
       "id": "year-2020-2029_price-010000-024999",
       "url": "data/catalog/year-2020-2029_price-010000-024999.json",
-      "count": 1162,
+      "count": 1176,
       "minYear": 2020,
       "maxYear": 2026,
-      "minPrice": 10150,
-      "maxPrice": 24958,
-      "bytes": 1967110,
-      "sha256": "1568e607c063a57bd0fd90dc9bdec9ea2ddb2e019a8547d198bcf4b509d7c8bf"
+      "minPrice": 10160,
+      "maxPrice": 24998,
+      "bytes": 1991844,
+      "sha256": "1b39da5cd38bbaf1c507805f3dbbaae191a74a92b57ee52dc53c19924a4e3acb"
     },
     {
       "id": "year-2020-2029_price-025000-049999",
       "url": "data/catalog/year-2020-2029_price-025000-049999.json",
-      "count": 1370,
+      "count": 1374,
       "minYear": 2020,
       "maxYear": 2027,
-      "minPrice": 25056,
+      "minPrice": 25077,
       "maxPrice": 49852,
-      "bytes": 2219732,
-      "sha256": "0a3c9211aa80503babc6036bb5e10732a5ddbec142d15bb2bf1243dc7fd133e2"
+      "bytes": 2226165,
+      "sha256": "330c33ef74e648867901bb0314487893f8ab57e32c1f7ff6956d9befa0f78081"
     },
     {
       "id": "year-2020-2029_price-050000-099999",
       "url": "data/catalog/year-2020-2029_price-050000-099999.json",
-      "count": 317,
+      "count": 324,
       "minYear": 2020,
       "maxYear": 2027,
       "minPrice": 50085,
-      "maxPrice": 97218,
-      "bytes": 501238,
-      "sha256": "32c12fb284667585cfd03c23337ef4f0b9589c0f9a64841e274077194db06c26"
+      "maxPrice": 98991,
+      "bytes": 511513,
+      "sha256": "e2f5a3d0032f4c6f7ca46ba9ef9508588e6885517b92b418603ecf6baa34ca05"
     },
     {
       "id": "year-2020-2029_price-100000-249999",
@@ -244,20 +244,20 @@
       "minYear": 2020,
       "maxYear": 2027,
       "minPrice": 101340,
-      "maxPrice": 168810,
+      "maxPrice": 171830,
       "bytes": 20159,
-      "sha256": "c8bc62be271bb8a910fe32a0d1ccd8ae3ec3284e37ca0ae1ad0c150db8a5c2a3"
+      "sha256": "83bb824c684df0164dce06752d24a7efdd30534bb3afb1f62a5d192ad7a546a0"
     },
     {
       "id": "year-2020-2029_price-unavailable",
       "url": "data/catalog/year-2020-2029_price-unavailable.json",
-      "count": 6821,
+      "count": 6790,
       "minYear": 2020,
       "maxYear": 2027,
       "minPrice": null,
       "maxPrice": null,
-      "bytes": 7263584,
-      "sha256": "457af034deea24d7616a643b72bec4c2db5d99095238bc4164a18a9fa9df2d66"
+      "bytes": 7228031,
+      "sha256": "d077056a393bd44a23b3f0e46fcf3528f81dd2f8182e0a0be439afe0e301d4f0"
     }
   ],
   "specCoverage": {
@@ -279,13 +279,13 @@
     {
       "name": "NHTSA vPIC",
       "url": "https://vpic.nhtsa.dot.gov/api/",
-      "retrievedAt": "2026-11-29T15:33:17Z",
+      "retrievedAt": "2026-12-06T15:39:13Z",
       "license": "U.S. federal government open data"
     },
     {
       "name": "ForCar",
       "url": "https://forcar.org/open-data/",
-      "retrievedAt": "2026-11-29T15:33:15Z",
+      "retrievedAt": "2026-12-06T15:39:12Z",
       "license": "CC BY 4.0",
       "priceMethodology": "Aggregated asking prices by make/model/model year; not completed sales or verified live inventory."
     },

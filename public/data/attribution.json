@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T15:33:26Z",
+  "generatedAt": "2026-12-06T15:39:25Z",
   "sources": [
     {
       "name": "EPA/DOE FuelEconomy.gov",
@@ -10,13 +10,13 @@
     {
       "name": "NHTSA vPIC",
       "url": "https://vpic.nhtsa.dot.gov/api/",
-      "retrievedAt": "2026-11-29T15:33:17Z",
+      "retrievedAt": "2026-12-06T15:39:13Z",
       "license": "U.S. federal government open data"
     },
     {
       "name": "ForCar",
       "url": "https://forcar.org/open-data/",
-      "retrievedAt": "2026-11-29T15:33:15Z",
+      "retrievedAt": "2026-12-06T15:39:12Z",
       "license": "CC BY 4.0",
       "priceMethodology": "Aggregated asking prices by make/model/model year; not completed sales or verified live inventory."
     },
