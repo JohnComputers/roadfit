@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "catalogVersion": "e988e8828549d4d3",
-  "generatedAt": "2026-12-06T15:39:25Z",
+  "catalogVersion": "197d80ff3dd76ebe",
+  "generatedAt": "2026-12-13T21:35:20Z",
   "total": 49799,
-  "priced": 15562,
-  "priceUnavailable": 34237,
-  "priceCoveragePercent": 31.25,
+  "priced": 15625,
+  "priceUnavailable": 34174,
+  "priceCoveragePercent": 31.38,
   "specCoverage": {
     "horsepower": 15251,
     "doors": 11565,
@@ -21,19 +21,19 @@
   },
   "sourceRows": {
     "epa": 50744,
-    "forcar": 7656
+    "forcar": 7704
   },
   "normalization": {
     "epaDuplicateConfigurationsRemoved": 945,
     "epaInvalidRowsRemoved": 0,
     "vpicMakeModelMatchedRecords": 13498,
     "priceJoinRules": {
-      "exact-normalized": 6362,
-      "explicit-descriptor-stripped": 9200
+      "exact-normalized": 6404,
+      "explicit-descriptor-stripped": 9221
     },
     "forcar": {
-      "rows": 7656,
-      "validRows": 7656,
+      "rows": 7704,
+      "validRows": 7704,
       "duplicateRows": 0
     }
   }
